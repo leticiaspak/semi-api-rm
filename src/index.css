@@ -1,0 +1,53 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 100vh;
+  height: auto;
+  overflow-x: hidden;
+  background-image: url('/bg.jpg');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  padding: 20px;
+}
+
+input, button{
+  padding: 5px;
+  border-radius: 5px;
+  outline: none;
+  border: none;
+  transition: all 200ms linear;
+}
+
+button{
+  opacity: 0.7;
+}
+
+button:hover{
+  cursor: pointer;
+    opacity: 1;
+}
+
+main{
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+@media (width <= 1024px){
+  body{
+      background-image: url('/bgMobile.jpg');
+  }
+}
